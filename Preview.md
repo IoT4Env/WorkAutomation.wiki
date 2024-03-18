@@ -1,7 +1,7 @@
 # Please refer to the README file for the base idea.
 
 This WIKI contains information about future development and ideas that can enhance this project.
-As those implementation come to live, they will be deleted to make room for other ideas.
+As those implementation come to life, they will be deleted to make room for other ideas.
 
 The WIKI is structured in 3 major areas:
 1. Weekly tasks => fairly easy to tackle
