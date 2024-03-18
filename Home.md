@@ -1,1 +1,1 @@
-Welcome to the WorkAutomation wiki!
+# Welcome to the WorkAutomation wiki
