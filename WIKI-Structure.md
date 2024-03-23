@@ -26,4 +26,8 @@ Style the front-end
 Start: 20/03/24
 Finish:
 
+Make multiple VBS files for different SQL actions (INSERT, CREATE, etc)
+Start: 23/03/24
+Finish: 
+
 ## EPIC tasks
