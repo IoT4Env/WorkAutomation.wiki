@@ -7,11 +7,11 @@ Finish:
 
 Add button for uploading sql query
 Start: 18/03/24
-Finish: 
+Finish: 23/03/24
 
 Use custom recycle bin icon
 Start: 18/03/24
-Finish: 
+Finish: 23/03/24
 
 ## Monthly tasks
 Alternative way to extract content from ods file (we might not be able to use Windows for testing)
@@ -26,7 +26,7 @@ Style the front-end
 Start: 20/03/24
 Finish:
 
-Make multiple VBS files for different SQL actions (INSERT, CREATE, etc)
+Make multiple VBS files (and possibly other ways) for different SQL actions (INSERT, CREATE, etc)
 Start: 23/03/24
 Finish: 
 
