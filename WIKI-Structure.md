@@ -1,17 +1,13 @@
-# From 18/03/24 to 25/03/24
+# From 25/03/24 to 31/03/24
 
 ## Weekly Tasks
 Translate everything in English
 Start: 18/03/24
 Finish: 
 
-Add button for uploading sql query
-Start: 18/03/24
-Finish: 23/03/24
-
-Use custom recycle bin icon
-Start: 18/03/24
-Finish: 23/03/24
+Keep code organized in files to function as resources
+Start: 29/03/24
+Finish: 
 
 ## Monthly tasks
 Alternative way to extract content from ods file (we might not be able to use Windows for testing)
