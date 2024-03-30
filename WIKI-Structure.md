@@ -3,7 +3,7 @@
 ## Weekly Tasks
 Translate everything in English
 Start: 18/03/24
-Finish: 
+Finish: 29/03/24
 
 Keep code organized in files to function as resources
 Start: 29/03/24
