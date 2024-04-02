@@ -1,13 +1,10 @@
-# From 25/03/24 to 31/03/24
+# From 01/04/24 to 07/04/24
 
 ## Weekly Tasks
-Translate everything in English
-Start: 18/03/24
-Finish: 29/03/24
 
 Keep code organized in files to function as resources
 Start: 29/03/24
-Finish: 
+Finish: 02/04/24
 
 Change html and css files name to clarify their functionality
 Start: 29/03/24
