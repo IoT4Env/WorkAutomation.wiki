@@ -12,7 +12,7 @@ Finish:
 
 Add documentation for all functions
 Start: 06/04/24
-Finish: 
+Finish: 06/04/24
 
 Verbose the insert file options to distinct them
 Start: 06/04/24
