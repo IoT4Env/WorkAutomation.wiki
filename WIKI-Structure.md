@@ -14,6 +14,10 @@ Add documentation for all functions
 Start: 06/04/24
 Finish: 
 
+Verbose the insert file options to distinct them
+Start: 06/04/24
+Finish: 
+
 ## Monthly tasks
 Alternative way to extract content from ods file (we might not be able to use Windows for testing)
 Start: 18/03/24
