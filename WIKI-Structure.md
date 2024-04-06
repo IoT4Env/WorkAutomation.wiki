@@ -10,14 +10,14 @@ Change html and css files name to clarify their functionality
 Start: 29/03/24
 Finish: 
 
-Add documnetation for all functions
+Add documentation for all functions
 Start: 06/04/24
 Finish: 
 
 ## Monthly tasks
 Alternative way to extract content from ods file (we might not be able to use Windows for testing)
 Start: 18/03/24
-Finish: 
+Finish: 06/04/24
 
 Add more filters for query
 Start: 18/03/24
