@@ -8,7 +8,7 @@ Finish: 02/04/24
 
 Change html and css files name to clarify their functionality
 Start: 29/03/24
-Finish: 
+Finish: 08/04/24
 
 Add documentation for all functions
 Start: 06/04/24
