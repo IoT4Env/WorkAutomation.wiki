@@ -2,6 +2,9 @@
 
 ## Weekly Tasks
 
+Let user select multiple rows to delete
+Start: 15/04/23
+Finish: 
 
 ## Monthly tasks
 
