@@ -1,4 +1,4 @@
-# From 15/04/24 to 21/04/24
+# From 29/04/24 to 05/05/24
 
 ## Weekly Tasks
 
@@ -10,7 +10,7 @@ Finish:
 
 Add more filters for query
 Start: 18/03/24
-Finish: 
+Finish: 4/05/24
 
 Style the front-end
 Start: 20/03/24
