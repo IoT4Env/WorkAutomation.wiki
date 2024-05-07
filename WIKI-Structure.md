@@ -6,6 +6,10 @@ Let user select multiple rows to delete
 Start: 15/04/23
 Finish: 06/05/24
 
+Adjust delete and update API to call the associated query once
+Start: 07/05/24
+Finish: 
+
 ## Monthly tasks
 
 Style the front-end
