@@ -4,13 +4,9 @@
 
 Let user select multiple rows to delete
 Start: 15/04/23
-Finish: 
+Finish: 06/05/24
 
 ## Monthly tasks
-
-Add more filters for query
-Start: 18/03/24
-Finish: 4/05/24
 
 Style the front-end
 Start: 20/03/24
