@@ -2,8 +2,8 @@
 
 ## Weekly Tasks
 
-Adjust delete and update API to call the associated query once\
-Start: 07/05/24\
+Add confermation window before deletion of row.\
+Start: 18/05/24\
 Finish: 
 
 ## Monthly tasks
