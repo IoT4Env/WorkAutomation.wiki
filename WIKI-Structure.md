@@ -1,10 +1,14 @@
-# From 13/05/24 to 19/05/24
+# From 20/05/24 to 26/05/24
 
 ## Weekly Tasks
 
-Add confermation window before deletion of row.\
+Add confirmation window before deletion of row.\
 Start: 18/05/24\
 Finish: 20/05/24
+
+Add settings hamburger menu.\
+Start: 20/05/24\
+Finish:
 
 ## Monthly tasks
 
