@@ -2,10 +2,6 @@
 
 ## Weekly Tasks
 
-Add confirmation window before deletion of row.\
-Start: 18/05/24\
-Finish: 20/05/24
-
 Add settings hamburger menu.\
 Start: 20/05/24\
 Finish:
@@ -14,6 +10,11 @@ Finish:
 
 Make multiple JS file SQL generator for actions like INSERT, CREATE, etc\
 Start: 23/03/24\
+Finish: 
+
+Configure the main page to handle a different ods file, and it's corresponding database.\
+Specifically, add the "Clients/Stakeholders" databse to the mix\
+Start: 22/05/24\
 Finish: 
 
 ## EPIC tasks
