@@ -6,6 +6,10 @@ Add settings hamburger menu.\
 Start: 20/05/24\
 Finish:
 
+Remember to update the readme describing new functionalities
+Start: 26/05/24
+Finish: 
+
 ## Monthly tasks
 
 Make multiple JS file SQL generator for actions like INSERT, CREATE, etc\
