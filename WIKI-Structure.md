@@ -1,10 +1,10 @@
-# From 20/05/24 to 26/05/24
+# From 27/05/24 to 02/06/24
 
 ## Weekly Tasks
 
 Add settings hamburger menu.\
 Start: 20/05/24\
-Finish:
+Finish: 26/05/24
 
 Remember to update the readme describing new functionalities
 Start: 26/05/24
@@ -17,7 +17,7 @@ Start: 23/03/24\
 Finish: 
 
 Configure the main page to handle a different ods file, and it's corresponding database.\
-Specifically, add the "Clients/Stakeholders" databse to the mix\
+Specifically, add the "Clients/Stakeholders" database to the mix\
 Start: 22/05/24\
 Finish: 
 
